@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Harry Potter",
+    "author": "J.K. Rowling",
+    "price": 500
+  },
+  {
+    "id": 2,
+    "name": "Angkana Nutsawat",
+    "author": "aaaa",
+    "price": 10000
+  }
+]
